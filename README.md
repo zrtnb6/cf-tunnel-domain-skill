@@ -4,7 +4,7 @@
 > through Cloudflare Tunnel — MCP/API-first, with a local `cloudflared`
 > fallback. No certificates to renew, no inbound ports to open.
 
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [中文说明](./README.zh-CN.md)
 
 ## Why this exists
@@ -84,4 +84,4 @@ local login flow and hand you one OAuth link to click (fallback path).
 
 ## License
 
-[MIT](./LICENSE) © zrtnb6
+[MITNC-1.0](./LICENSE) © zrtnb6
