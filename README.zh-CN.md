@@ -3,7 +3,7 @@
 > 一个 agent skill：用 Cloudflare Tunnel 给自托管服务绑定公网 HTTPS 域名。
 > MCP/API 优先，本地 `cloudflared` 兜底。不用管证书、不用开裸端口。
 
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [English](./README.md)
 
 ## 为什么做这个
@@ -77,4 +77,4 @@ agent 会先跑只读预检、确认后端能响应、敏感服务先问要不�
 
 ## License
 
-[MIT](./LICENSE) © zrtnb6
+[MITNC-1.0](./LICENSE) © zrtnb6
